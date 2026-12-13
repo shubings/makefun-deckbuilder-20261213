@@ -1,6 +1,8 @@
 # Tidebound Lantern
 
 [![make.fun competition](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/shubings/makefun-deckbuilder-20261213/rank.svg)
+![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/shubings/makefun-deckbuilder-20261213/reward.svg)
 
 A roguelike deckbuilder of light against the tide, built for the
 [make.fun bounty](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600).
